@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081713">
+  <meta name="description" content="A little Christmas love story, made just for you.">
+  <title>Our Little Christmas · For You, Always</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="snow-layer snow-back" aria-hidden="true"></div>
+  <div class="snow-layer snow-front" aria-hidden="true"></div>
+  <div class="holiday-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="holiday-stamp" aria-hidden="true">MERRY<br><b>♡</b><br>CHRISTMAS</div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="ambient-glow glow-a"></div><div class="ambient-glow glow-b"></div>
+  <div class="progress"><span id="progressBar"></span></div>
+
+  <main class="story" id="story">
+    <section class="chapter opening active" id="opening">
+      <div class="top-meta"><span>A LOVE LETTER FROM MY HEART</span><span>THE FIRST PAGE</span></div>
+      <div class="opening-center">
+        <p class="season-kicker reveal">✦ A LITTLE CHRISTMAS MAGIC, MADE FOR YOU ✦</p>
+        <p class="overline reveal">IF I COULD PAUSE TIME</p>
+        <h1 class="reveal delay-1">This Christmas,<br>my only wish is <em>you</em></h1>
+        <p class="subline reveal delay-2">You make every season feel warmer, brighter, and more beautiful.</p>
+        <button class="text-cta reveal delay-3" id="beginBtn">UNWRAP A LITTLE LOVE<span>↗</span></button>
+      </div>
+      <div class="bottom-meta"><span>EVERY WORD IS FROM MY HEART</span><span>JUST YOU, ALWAYS ♡</span></div>
+      <div class="film-counter">01 <i></i> 03</div>
+    </section>
+
+    <section class="chapter memory" id="memory">
+      <div class="top-meta"><span>MY FAVOURITE PLACE IS WITH YOU</span><span>THE LITTLE THINGS</span></div>
+      <div class="memory-layout">
+        <div class="memory-copy">
+          <p class="season-kicker">✦ THE MOST BEAUTIFUL GIFT ✦</p><p class="overline">IF THE WORLD GAVE ME ONE WISH</p>
+          <h2>I ask for<br><em>more time with you.</em></h2>
+          <p class="body-copy">I'd wrap up your sleepy smiles, your silly stories, and every little moment together. No ribbon could make a gift more precious than the time I get with you.</p>
+          <p class="handwritten">You are my favourite hello, and the one goodbye I never want to say. ♡</p>
+          <button class="text-cta" id="nextBtn"><span>OPEN THE NEXT LITTLE SURPRISE</span></button>
+        </div>
+        <div class="memory-art" aria-hidden="true">
+          <div class="frame frame-back"></div>
+          <div class="frame frame-front">
+            <div class="photo-placeholder">
+              <span class="sun"></span><span class="horizon"></span>
+              <span class="silhouette silhouette-one"></span><span class="silhouette silhouette-two"></span>
+              <span class="photo-caption">my favourite place: beside you</span>
+            </div>
+          </div>
+          <span class="scribble">you + me</span>
+          <div class="mini-tree" aria-hidden="true"><span class="tree-star">✦</span><i></i><i></i><i></i><b></b></div>
+        </div>
+      </div>
+      <div class="bottom-meta"><span>EVERY LAUGH, EVERY MEMORY</span><span>I'D CHOOSE THEM ALL AGAIN</span></div>
+      <div class="film-counter">02 <i></i> 03</div>
+    </section>
+
+    <section class="chapter question" id="question">
+      <div class="top-meta"><span>A QUESTION I'VE HELD CLOSE</span><span>WITH ALL MY LOVE</span></div>
+      <div class="question-center">
+        <div class="tiny-orbit"><span>♡</span></div>
+        <p class="season-kicker">✦ UNDER THE CHRISTMAS LIGHTS ✦</p><p class="overline">MY HEART HAS ONE QUESTION…</p>
+        <h2>Will you be<br><em>my forever gift?</em></h2>
+        <p class="forever">If I could ask Santa for one thing, it would be a lifetime of little moments, warm hugs, and Christmas mornings with you.</p>
+        <p class="question-note">No perfect fairytale needed. Just two hearts, a little Christmas magic, and a love that keeps choosing each other.</p>
+        <div class="answer-actions">
+          <button class="yes-button" id="yesBtn">YES, MY CHRISTMAS WISH <span>♥</span></button>
+          <button class="soft-button" id="maybeBtn">I'm blushing…</button>
+        </div>
+        <p class="tiny-note" id="tinyNote">Take your time, my love. You are already my favourite kind of magic.</p>
+      </div>
+      <div class="bottom-meta"><span>JUST ONE HONEST HEART</span><span>AND A FOREVER PROMISE</span></div>
+      <div class="film-counter">03 <i></i> 03</div>
+    </section>
+  </main>
+
+  <section class="finale" id="finale" aria-hidden="true">
+    <canvas id="confetti"></canvas>
+    <div class="finale-content">
+      <p class="season-kicker">✦ MERRY CHRISTMAS, MY LOVE ✦</p><p class="overline">IF I COULD MAKE ONE WISH COME TRUE</p>
+      <div class="final-heart">♥</div>
+      <h2>My favourite gift<br><em>will always be you</em></h2>
+      <p class="final-copy">The lights will fade, the snow will melt, and the season will pass — but I will keep choosing you, in every season that follows.</p>
+      <div class="final-rule"></div>
+      <p class="signature">With all my love <em>this Christmas and always.</em></p>
+      <button class="replay" id="replayBtn">OPEN OUR LITTLE STORY AGAIN ↺</button>
+    </div>
+  </section>
+  <div class="christmas-footer" aria-hidden="true">MADE WITH LOVE <span>✦</span> DECEMBER 2026</div>
+  <script src="script.js"></script>
+</body>
+</html>
